@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BroStack | Elite Digital Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <span class="logo-bracket">{</span>
+                    <span class="logo-bs">BS</span>
+                    <span class="logo-bracket">}</span>
+                </div>
+                <span class="logo-text">BroStack</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Our Work</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#contact" class="nav-cta">Start Project</a></li>
+            </ul>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="pulse"></span>
+                <span>Available for Q1 2025 Projects</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="line">We Build</span>
+                <span class="line gradient-text">Digital Experiences</span>
+                <span class="line">That Convert</span>
+            </h1>
+            <p class="hero-subtitle">
+                One team. One vision. Crafting premium websites, mobile apps,
+                and web applications that transform businesses and captivate users.
+            </p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">
+                    <span>Start Your Project</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#work" class="btn btn-secondary">
+                    <span>View Our Work</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="150">0</span>
+                    <span class="stat-label">Projects Delivered</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="98">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">Client Satisfaction</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="12">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Years Combined Experience</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Trusted By Section -->
+    <section class="trusted">
+        <div class="container">
+            <p class="trusted-label">Trusted by innovative companies</p>
+            <div class="logo-carousel">
+                <div class="logo-track">
+                    <div class="company-logo">TechFlow</div>
+                    <div class="company-logo">Quantum AI</div>
+                    <div class="company-logo">CloudNine</div>
+                    <div class="company-logo">DataPulse</div>
+                    <div class="company-logo">NovaSoft</div>
+                    <div class="company-logo">CyberEdge</div>
+                    <div class="company-logo">TechFlow</div>
+                    <div class="company-logo">Quantum AI</div>
+                    <div class="company-logo">CloudNine</div>
+                    <div class="company-logo">DataPulse</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Full-Stack Excellence,<br><span class="gradient-text">End-to-End Solutions</span></h2>
+                <p class="section-subtitle">From concept to deployment, we handle every aspect of your digital product with precision and creativity.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-service="web">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/>
+                            <path d="M8 21h8M12 17v4"/>
+                        </svg>
+                    </div>
+                    <h3>Website Development</h3>
+                    <p>Stunning, responsive websites that capture your brand essence and drive conversions. Built with cutting-edge technologies.</p>
+                    <ul class="service-features">
+                        <li>Custom Design</li>
+                        <li>SEO Optimized</li>
+                        <li>Lightning Fast</li>
+                    </ul>
+                    <a href="#contact" class="service-link">
+                        Learn More
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-card featured" data-service="mobile">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="5" y="2" width="14" height="20" rx="3"/>
+                            <path d="M12 18h.01"/>
+                        </svg>
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Native and cross-platform mobile applications that users love. iOS, Android, or both – we've got you covered.</p>
+                    <ul class="service-features">
+                        <li>iOS & Android</li>
+                        <li>React Native</li>
+                        <li>Flutter</li>
+                    </ul>
+                    <a href="#contact" class="service-link">
+                        Learn More
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-card" data-service="webapp">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Web Applications</h3>
+                    <p>Powerful, scalable web applications tailored to your business needs. From SaaS platforms to enterprise solutions.</p>
+                    <ul class="service-features">
+                        <li>Custom Dashboards</li>
+                        <li>API Integration</li>
+                        <li>Cloud Native</li>
+                    </ul>
+                    <a href="#contact" class="service-link">
+                        Learn More
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="tech-stack">
+        <div class="container">
+            <div class="tech-content">
+                <span class="section-tag">Our Arsenal</span>
+                <h2 class="section-title">Powered by <span class="gradient-text">Modern Tech</span></h2>
+                <p>We use the latest and most reliable technologies to build products that scale.</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-item" data-tooltip="React">
+                    <div class="tech-icon react">⚛️</div>
+                </div>
+                <div class="tech-item" data-tooltip="Node.js">
+                    <div class="tech-icon node">🟢</div>
+                </div>
+                <div class="tech-item" data-tooltip="TypeScript">
+                    <div class="tech-icon ts">TS</div>
+                </div>
+                <div class="tech-item" data-tooltip="Python">
+                    <div class="tech-icon python">🐍</div>
+                </div>
+                <div class="tech-item" data-tooltip="AWS">
+                    <div class="tech-icon aws">☁️</div>
+                </div>
+                <div class="tech-item" data-tooltip="MongoDB">
+                    <div class="tech-icon mongo">🍃</div>
+                </div>
+                <div class="tech-item" data-tooltip="PostgreSQL">
+                    <div class="tech-icon postgres">🐘</div>
+                </div>
+                <div class="tech-item" data-tooltip="Flutter">
+                    <div class="tech-icon flutter">💙</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work/Portfolio Section -->
+    <section class="work" id="work">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Portfolio</span>
+                <h2 class="section-title">Projects That <span class="gradient-text">Speak Results</span></h2>
+                <p class="section-subtitle">A selection of our finest work that has helped businesses achieve their goals.</p>
+            </div>
+            <div class="work-grid">
+                <div class="work-item large">
+                    <div class="work-image" style="background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);">
+                        <div class="work-preview">
+                            <div class="browser-mockup">
+                                <div class="browser-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="browser-content">E-Commerce Platform</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <span class="work-category">Web Application</span>
+                        <h3>ShopFlow Pro</h3>
+                        <p>Complete e-commerce solution with AI-powered recommendations</p>
+                        <div class="work-stats">
+                            <span>+340% Sales</span>
+                            <span>2M+ Users</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item">
+                    <div class="work-image" style="background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);">
+                        <div class="work-preview">
+                            <div class="phone-mockup">
+                                <div class="phone-notch"></div>
+                                <div class="phone-content">Fitness App</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <span class="work-category">Mobile App</span>
+                        <h3>FitSync</h3>
+                        <p>Health & fitness tracking application</p>
+                        <div class="work-stats">
+                            <span>500K Downloads</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item">
+                    <div class="work-image" style="background: linear-gradient(135deg, #fb923c 0%, #dc2626 100%);">
+                        <div class="work-preview">
+                            <div class="browser-mockup small">
+                                <div class="browser-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="browser-content">SaaS Dashboard</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <span class="work-category">Web App</span>
+                        <h3>DataViz Pro</h3>
+                        <p>Analytics dashboard for enterprises</p>
+                        <div class="work-stats">
+                            <span>Fortune 500 Client</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item">
+                    <div class="work-image" style="background: linear-gradient(135deg, #fdba74 0%, #f97316 100%);">
+                        <div class="work-preview">
+                            <div class="phone-mockup">
+                                <div class="phone-notch"></div>
+                                <div class="phone-content">Food Delivery</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <span class="work-category">Mobile App</span>
+                        <h3>QuickBite</h3>
+                        <p>On-demand food delivery platform</p>
+                        <div class="work-stats">
+                            <span>1M+ Orders</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item">
+                    <div class="work-image" style="background: linear-gradient(135deg, #fcd34d 0%, #d97706 100%);">
+                        <div class="work-preview">
+                            <div class="browser-mockup small">
+                                <div class="browser-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="browser-content">Real Estate</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <span class="work-category">Website</span>
+                        <h3>HomeQuest</h3>
+                        <p>Modern real estate marketplace</p>
+                        <div class="work-stats">
+                            <span>$50M+ in Sales</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="work-cta">
+                <a href="#contact" class="btn btn-primary">
+                    <span>Start Your Success Story</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">How We Work</span>
+                <h2 class="section-title">Our <span class="gradient-text">Proven Process</span></h2>
+                <p class="section-subtitle">A streamlined approach that delivers exceptional results, every time.</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Discovery</h3>
+                        <p>We dive deep into your business goals, target audience, and competition to create a winning strategy.</p>
+                    </div>
+                    <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21l-4.35-4.35"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Design</h3>
+                        <p>Our designers craft stunning visuals and intuitive user experiences that captivate and convert.</p>
+                    </div>
+                    <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                            <path d="M2 2l7.586 7.586"/>
+                            <circle cx="11" cy="11" r="2"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Develop</h3>
+                        <p>Clean, scalable code brings your vision to life. We build with performance and maintainability in mind.</p>
+                    </div>
+                    <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="16 18 22 12 16 6"/>
+                            <polyline points="8 6 2 12 8 18"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Launch & Support</h3>
+                        <p>We ensure a smooth deployment and provide ongoing support to keep your product running perfectly.</p>
+                    </div>
+                    <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Client Love</span>
+                <h2 class="section-title">What Our <span class="gradient-text">Clients Say</span></h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"BroStack transformed our outdated website into a conversion machine. Our leads increased by 400% in just 3 months!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SK</div>
+                        <div class="author-info">
+                            <strong>Sarah Kim</strong>
+                            <span>CEO, TechFlow Inc.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"The mobile app they built for us exceeded all expectations. Professional, responsive, and incredibly talented team."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <strong>Marcus Rodriguez</strong>
+                            <span>Founder, FitSync</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Working with BroStack felt like having an in-house team. They truly care about your success and deliver excellence."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EJ</div>
+                        <div class="author-info">
+                            <strong>Emily Johnson</strong>
+                            <span>CTO, DataPulse</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Crew</span>
+                <h2 class="section-title">Meet the <span class="gradient-text">BroStack Team</span></h2>
+                <p class="section-subtitle">A talented team united by passion for code and commitment to excellence.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="member-placeholder">
+                            <span>👨‍💻</span>
+                        </div>
+                        <div class="member-social">
+                            <a href="#" aria-label="LinkedIn">in</a>
+                            <a href="#" aria-label="GitHub">gh</a>
+                        </div>
+                    </div>
+                    <h3>Team Member</h3>
+                    <span class="member-role">Lead Full-Stack Developer</span>
+                    <p>Architecture & Backend Specialist</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="member-placeholder">
+                            <span>🎨</span>
+                        </div>
+                        <div class="member-social">
+                            <a href="#" aria-label="LinkedIn">in</a>
+                            <a href="#" aria-label="Dribbble">dr</a>
+                        </div>
+                    </div>
+                    <h3>Team Member</h3>
+                    <span class="member-role">UI/UX Designer & Frontend</span>
+                    <p>Design Systems & User Experience</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="member-placeholder">
+                            <span>📱</span>
+                        </div>
+                        <div class="member-social">
+                            <a href="#" aria-label="LinkedIn">in</a>
+                            <a href="#" aria-label="GitHub">gh</a>
+                        </div>
+                    </div>
+                    <h3>Team Member</h3>
+                    <span class="member-role">Mobile App Developer</span>
+                    <p>iOS, Android & Cross-Platform</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="member-placeholder">
+                            <span>☁️</span>
+                        </div>
+                        <div class="member-social">
+                            <a href="#" aria-label="LinkedIn">in</a>
+                            <a href="#" aria-label="GitHub">gh</a>
+                        </div>
+                    </div>
+                    <h3>Team Member</h3>
+                    <span class="member-role">DevOps & Cloud Architect</span>
+                    <p>Infrastructure & Scalability</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Build Something <span class="gradient-text">Extraordinary?</span></h2>
+                <p>Let's turn your vision into a digital reality. Get a free consultation and project estimate.</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary btn-large">
+                        <span>Get Free Consultation</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:hello@brostack.dev" class="btn btn-outline btn-large">
+                        <span>hello@brostack.dev</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let's Start Your <span class="gradient-text">Project</span></h2>
+                    <p>Fill out the form and we'll get back to you within 24 hours with a free consultation.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <strong>Email Us</strong>
+                                <span>hello@brostack.dev</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <strong>Location</strong>
+                                <span>Remote-First, Worldwide</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">⚡</div>
+                            <div>
+                                <strong>Response Time</strong>
+                                <span>Within 24 hours</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="service" name="service" required>
+                            <option value="" disabled selected>Select a Service</option>
+                            <option value="website">Website Development</option>
+                            <option value="mobile">Mobile App Development</option>
+                            <option value="webapp">Web Application</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <label for="service">Service Needed</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="budget" name="budget">
+                            <option value="" disabled selected>Project Budget</option>
+                            <option value="5k-10k">$5,000 - $10,000</option>
+                            <option value="10k-25k">$10,000 - $25,000</option>
+                            <option value="25k-50k">$25,000 - $50,000</option>
+                            <option value="50k+">$50,000+</option>
+                        </select>
+                        <label for="budget">Budget Range</label>
+                    </div>
+                    <div class="form-group full-width">
+                        <textarea id="message" name="message" placeholder="Tell us about your project..." rows="4" required></textarea>
+                        <label for="message">Project Details</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large full-width">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <span class="logo-bracket">{</span>
+                            <span class="logo-bs">BS</span>
+                            <span class="logo-bracket">}</span>
+                        </div>
+                        <span class="logo-text">BroStack</span>
+                    </a>
+                    <p>A talented team building digital excellence. Premium websites, mobile apps, and web applications.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="GitHub">gh</a>
+                        <a href="#" aria-label="Dribbble">dr</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Website Development</a></li>
+                        <li><a href="#services">Mobile Apps</a></li>
+                        <li><a href="#services">Web Applications</a></li>
+                        <li><a href="#services">UI/UX Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#work">Portfolio</a></li>
+                        <li><a href="#process">Process</a></li>
+                        <li><a href="#team">Team</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BroStack. All rights reserved. Built with 🧡 by the team.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
